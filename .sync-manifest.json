@@ -2548,6 +2548,41 @@
     },
     {
       "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-11-28-LLM-Wiki遇上Ontology：让企业知识库从搜得到走向用得准.md",
+      "output": "2026-11-28-LLM-Wiki遇上Ontology：让企业知识库从搜得到走向用得准-a2a52e87.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-11-28-企业知识库如何做检索评估：从黄金集CI回归到Eval-2.0消融与成本透明.md",
+      "output": "2026-11-28-企业知识库如何做检索评估：从黄金集CI回归到Eval-2.0消融与成本透明-5543f92c.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-11-29-Claude-to-IM-skill：把Claude-Code和Codex接进微信飞书的纯CLI桥接.md",
+      "output": "2026-11-29-Claude-to-IM-skill：把Claude-Code和Codex接进微信飞书的纯CLI桥接-927394a7.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-11-29-guizang-social-card-skill：用单文件HTML和Playwright校验把社交卡片做成工程.md",
+      "output": "2026-11-29-guizang-social-card-skill：用单文件HTML和Playwright校验把社交卡片做成工程-993381b2.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-11-29-line-art-animation：不靠视频模型，用四个零依赖TS模块和SVG解算手绘线稿动画.md",
+      "output": "2026-11-29-line-art-animation：不靠视频模型，用四个零依赖TS模块和SVG解算手绘线稿动画-d739979d.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-11-29-不到一个月狂揽 2.3 万 Star！这个开源神器，专治 Vibe Coding 的“浓重 AI 味”.md",
+      "output": "2026-11-29-不到一个月狂揽 2.3 万 Star！这个开源神器，专治 Vibe Coding 的“浓重 AI 味”-df2e186a.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-11-29-基于LLM-Agent的生产问题预测与影响面分析：从混合架构到Brier-Score回测闭环.md",
+      "output": "2026-11-29-基于LLM-Agent的生产问题预测与影响面分析：从混合架构到Brier-Score回测闭环-40a6daa5.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
       "file": "Claude Code 超时问题排查与解决方案（超详细版）.md",
       "output": "Claude Code 超时问题排查与解决方案（超详细版）-0ed7f3bb.md"
     },
