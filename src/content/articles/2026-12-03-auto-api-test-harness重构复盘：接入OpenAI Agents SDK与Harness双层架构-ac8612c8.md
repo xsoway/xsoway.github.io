@@ -213,13 +213,7 @@ LLMOFF=1 AH_LOCAL_OBS=0 AH_TRACE_ENABLED=0 uv run --locked pytest -q -p no:cache
 
 ---
 
-## 标题候选（供公众号发布选择）
-
-1. 《auto-api-test-harness 重构复盘：从单轮 Prompt 到 OpenAI Agents SDK + Harness + AgentLoop》
-2. 《把 API 自动化测试框架接上 OpenAI Agents SDK：我是怎么先建门禁、再跑 AgentLoop 的》
-3. 《从 698 到 728 条离线测试：开源 API 测试框架的 AgentLoop、Sandbox 与报告重构实录》
-4. 《API 自动化测试接入 AgentLoop 踩坑记：防假绿门禁、禁删断言护栏与报告四轮改版》
 
 ---
 
-**推荐标签**：`AI测试` `API自动化测试` `OpenAI Agents SDK` `AgentLoop` `Test Harness` `Pytest` `开源项目`
+`AI测试` `API自动化测试` `OpenAI Agents SDK` `AgentLoop` `Test Harness` `Pytest` `开源项目`

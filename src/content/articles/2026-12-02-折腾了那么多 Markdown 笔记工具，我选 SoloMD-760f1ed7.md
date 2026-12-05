@@ -1,8 +1,8 @@
 ---
 title: "折腾了那么多 Markdown 笔记工具，我选 SoloMD"
 created: "2026-12-02"
-tags: ["KnowledgeBase","SoloMD","Markdown","知识管理","AICoding","软件测试"]
-category: "Alan の自用开源"
+tags: ["- KnowledgeBase"]
+category: "- Alan の分享"
 published: true
 ---
 
@@ -61,6 +61,6 @@ SoloMD 的本地优先也有实际成本。跨设备时，可以按工作区选�
 
 项目能力以 v5.4.8 的发布资料、中文文档和对应源码为依据。同类产品对照参考各自官方资料。退款回归目录为模拟示例，可用来核对工作区、双链和导出是否符合实际需要。
 
-[SoloMD GitHub 项目及下载入口](https://github.com/zhitongblog/solomd)
+https://github.com/zhitongblog/solomd
 
-**推荐标签** #SoloMD #Markdown #本地笔记 #知识管理 #AI工具 #软件测试
+ #SoloMD #Markdown #本地笔记 #知识管理 #AI工具 #软件测试

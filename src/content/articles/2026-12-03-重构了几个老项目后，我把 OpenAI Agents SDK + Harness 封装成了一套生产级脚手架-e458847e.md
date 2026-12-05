@@ -2,7 +2,7 @@
 title: "重构了几个老项目后，我把 OpenAI Agents SDK + Harness 封装成了一套生产级脚手架"
 created: "2026-12-02"
 tags: ["- KnowledgeBase"]
-category: "AI工程化"
+category: "- Alan の开源"
 published: true
 ---
 
@@ -314,7 +314,7 @@ uv run python examples/sandbox_api_self_heal/run_self_heal.py
 
 ---
 
-做 Agent 应用开发，前期比拼的是谁能把 Demo 跑通，中后期真正拉开差距的，是谁能把大模型的“非确定性”关进稳定、可观测、可调度的工程笼子里。把这套 `OpenAI Agents SDK + Harness + Sandbox 双模 + 观测底座` 沉淀成统一脚手架和 Skill 之后，无论是轻量业务改造还是重度测试自愈闭环，我终于可以把精力从“反复教 AI 写框架代码和补埋点”里解放出来，真正聚焦在业务场景和调度监控体系本身。
+做 Agent 应用开发，前期比拼的是谁能把 Demo 跑通，中后期真正拉开差 A距的，是谁能把大模型的“非确定性”关进稳定、可观测、可调度的工程笼子里。把这套 `OpenAI Agents SDK + Harness + Sandbox 双模 + 观测底座` 沉淀成统一脚手架和 Skill 之后，无论是轻量业务改造还是重度测试自愈闭环，我终于可以把精力从“反复教 AI 写框架代码和补埋点”里解放出来，真正聚焦在业务场景和调度监控体系本身。
 
 ---
 
