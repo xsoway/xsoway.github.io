@@ -2648,6 +2648,31 @@
     },
     {
       "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-12-11-AI接口测试架构总览：为什么我们砍掉重表单，用6标签单焦点工作台重构测试平台.md",
+      "output": "2026-12-11-AI接口测试架构总览：为什么我们砍掉重表单，用6标签单焦点工作台重构测试平台-e00afe0d.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-12-11-不止于跑通与报错：双引擎执行、5档智能归因评审与Pi助手排障闭环.md",
+      "output": "2026-12-11-不止于跑通与报错：双引擎执行、5档智能归因评审与Pi助手排障闭环-3a6c59ea.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-12-11-从用例资产到持续守护：线上巡检池、有界探索、Bug反哺与Meta-JiT变更探测.md",
+      "output": "2026-12-11-从用例资产到持续守护：线上巡检池、有界探索、Bug反哺与Meta-JiT变更探测-6dc14250.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-12-11-告别盲目猜字段：多源零摩擦导入与规则+AI字段约束确认门禁实战.md",
+      "output": "2026-12-11-告别盲目猜字段：多源零摩擦导入与规则+AI字段约束确认门禁实战-3e4dc1e0.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-12-11-跨系统接口链路自动串联：值指纹关联算法、流程编排与双模式用例生成.md",
+      "output": "2026-12-11-跨系统接口链路自动串联：值指纹关联算法、流程编排与双模式用例生成-95de93fb.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
       "file": "Claude Code 超时问题排查与解决方案（超详细版）.md",
       "output": "Claude Code 超时问题排查与解决方案（超详细版）-0ed7f3bb.md"
     },
