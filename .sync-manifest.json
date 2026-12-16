@@ -2698,6 +2698,41 @@
     },
     {
       "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-12-15-一轮排查调20次工具的坑：把多步QA Skill从MCP编排改成确定性脚本驱动.md",
+      "output": "2026-12-15-一轮排查调20次工具的坑：把多步QA Skill从MCP编排改成确定性脚本驱动-40260df8.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-12-15-不把Testkube硬塞进本地工作站：L3分层发版闸门与强制四类失败归因设计.md",
+      "output": "2026-12-15-不把Testkube硬塞进本地工作站：L3分层发版闸门与强制四类失败归因设计-0df8d4b0.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-12-15-为什么不并联接入5款开源代码图谱？三层边置信度与业务模块映射表实战.md",
+      "output": "2026-12-15-为什么不并联接入5款开源代码图谱？三层边置信度与业务模块映射表实战-4eda09df.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-12-15-别让大模型猜代码红线：用确定性机械门与Semgrep只读扫描根治AI评审否定盲区.md",
+      "output": "2026-12-15-别让大模型猜代码红线：用确定性机械门与Semgrep只读扫描根治AI评审否定盲区-7b4c01ba.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-12-15-告别24KB截断与幻觉行号：全量分片、并行3-Lane与独立反思证伪的代码评审改造.md",
+      "output": "2026-12-15-告别24KB截断与幻觉行号：全量分片、并行3-Lane与独立反思证伪的代码评审改造-5de48d78.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-12-15-告别沉默自嗨与知识库越攒越脏：四大北极星质量指标与Playbook可控自进化闭环.md",
+      "output": "2026-12-15-告别沉默自嗨与知识库越攒越脏：四大北极星质量指标与Playbook可控自进化闭环-6b418beb.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-12-15-存量全绿线上却挂了？双轨必测矩阵、断言强度拦截与JIT增量探针闭环实践.md",
+      "output": "2026-12-15-存量全绿线上却挂了？双轨必测矩阵、断言强度拦截与JIT增量探针闭环实践-3141d3c5.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
       "file": "Claude Code 超时问题排查与解决方案（超详细版）.md",
       "output": "Claude Code 超时问题排查与解决方案（超详细版）-0ed7f3bb.md"
     },
