@@ -2698,6 +2698,11 @@
     },
     {
       "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
+      "file": "2026-12-15-Semgrep 怎么用？从写第一条规则到扫描 Git 分支.md",
+      "output": "2026-12-15-Semgrep 怎么用？从写第一条规则到扫描 Git 分支-e555025e.md"
+    },
+    {
+      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
       "file": "2026-12-15-一轮排查调20次工具的坑：把多步QA Skill从MCP编排改成确定性脚本驱动.md",
       "output": "2026-12-15-一轮排查调20次工具的坑：把多步QA Skill从MCP编排改成确定性脚本驱动-40260df8.md"
     },
@@ -2710,11 +2715,6 @@
       "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
       "file": "2026-12-15-为什么不并联接入5款开源代码图谱？三层边置信度与业务模块映射表实战.md",
       "output": "2026-12-15-为什么不并联接入5款开源代码图谱？三层边置信度与业务模块映射表实战-4eda09df.md"
-    },
-    {
-      "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
-      "file": "2026-12-15-别让大模型猜代码红线：用确定性机械门与Semgrep只读扫描根治AI评审否定盲区.md",
-      "output": "2026-12-15-别让大模型猜代码红线：用确定性机械门与Semgrep只读扫描根治AI评审否定盲区-7b4c01ba.md"
     },
     {
       "source": "/Users/xulanzhong/Desktop/my-ai-workspace/Alan-Workspace/01-Articles",
