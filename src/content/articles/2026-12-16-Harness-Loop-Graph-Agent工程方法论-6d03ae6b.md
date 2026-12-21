@@ -1,14 +1,13 @@
 ---
 title: "Harness、Loop 与 Graph：如何构建真正能够完成任务的 AI Agent"
 created: "2026-12-16"
-tags: ["KnowledgeBase","Agent","HarnessEngineering","LoopEngineering","GraphEngineering","软件质量工程"]
-category: "Alan の分享"
+tags: ["- KnowledgeBase"]
+category: "- Alan の手札"
 published: true
 ---
 
 # Harness、Loop 与 Graph：如何构建真正能够完成任务的 AI Agent
 
-原文作者：@0xjmori；[原文](https://x.com/0xjmori/status/2131733742292963674?s=46)。本文为中文技术整理及工程扩展，原文引用的社交媒体内容未独立核验，原图未随文本提供。
 
 ## 1. 从虚假完成到工程交付
 
@@ -211,6 +210,8 @@ flowchart TD
 
 Prompt 定义做什么，Context 定义看到什么，Harness 定义在哪里工作，Loop 定义如何证明完成，Graph 定义下一步由谁执行。真正的工程优势来自持续积累的契约、工具、测试、状态与关卡，而不是无限增加模型调用。
 
-推荐标题：为什么你的 AI Agent 总说完成了，却根本没做完？
+原文作者：@0 xjmori；
+[原文]https://x.com/0xjmori/status/2131733742292963674?s=46
+
 
 推荐标签：#AI Agent #Harness Engineering #Loop Engineering #Graph Engineering #软件测试 #测试智能化 #Agent架构

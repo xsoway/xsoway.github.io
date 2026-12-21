@@ -1,7 +1,7 @@
 ---
 title: "Autonomous Loops 与 Agent Harness 工程实践：从自主循环到可控的智能体系统"
 created: "2026-12-16"
-tags: ["KnowledgeBase","AgentLoop","AgentHarness","ECC","AI","QAT","自动化测试"]
+tags: ["- KnowledgeBase"]
 category: "- Alan の分享"
 published: true
 ---
@@ -12,9 +12,7 @@ published: true
 
 它涉及 Agent Loop、Agent Harness、多 Agent 协作、上下文工程、质量门禁和自主软件工程。
 
-- 原文：[autonomous-loops/SKILL.md](https://github.com/affaan-m/ECC/blob/main/.kiro/skills/autonomous-loops/SKILL.md)
-- 所属项目：[affaan-m/ECC](https://github.com/affaan-m/ECC)
-- 前文记录：文档 541 行；从 v1.8.0 开始正式名称变更为 `continuous-agent-loop`，旧名称暂时保留用于兼容。本次整理未重新核验版本及行数。
+
 
 ## 一、这个 Skill 解决什么问题？
 
@@ -391,6 +389,10 @@ flowchart TD
 
 ---
 
-## 推荐标签
+- 原文：[autonomous-loops/SKILL.md]
+- https://github.com/affaan-m/ECC/blob/main/.kiro/skills/autonomous-loops/SKILL.md
+- 所属项目：[affaan-m/ECC]
+- https://github.com/affaan-m/ECC
+- 前文记录：文档 541 行；从 v 1.8.0 开始正式名称变更为 `continuous-agent-loop`，旧名称暂时保留用于兼容。本次整理未重新核验版本及行数。
 
 #AI #AgentLoop #AgentHarness #AgentEngineering #ECC #AutonomousLoops #ContinuousAgentLoop #多智能体 #上下文工程 #质量门禁 #软件工程 #测试智能化 #自动化测试 #QAT #开源
