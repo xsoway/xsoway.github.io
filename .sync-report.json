@@ -549,8 +549,9 @@
     "2026-12-15-告别24KB截断与幻觉行号：全量分片、并行3-Lane与独立反思证伪的代码评审改造.md",
     "2026-12-15-告别沉默自嗨与知识库越攒越脏：四大北极星质量指标与Playbook可控自进化闭环.md",
     "2026-12-15-存量全绿线上却挂了？双轨必测矩阵、断言强度拦截与JIT增量探针闭环实践.md",
-    "2026-12-16-Autonomous-Loops与Agent-Harness工程实践.md",
+    "2026-12-16-Autonomous-Loops与Agent-Harness工程实践 1.md",
     "2026-12-16-Harness-Loop-Graph-Agent工程方法论.md",
+    "2026-12-22-今年,最后一个提示词 (我与AI的2026).md",
     "Claude Code 超时问题排查与解决方案（超详细版）.md",
     "Codex CLI vs  Codex App.md",
     "OpenClaw 优化复盘：从能跑，到可控，到可沉淀.md",
@@ -843,7 +844,9 @@
     "alan-wechat-article-style/scripts/README.md",
     "公众号-接口测试框架系列-方案.md"
   ],
-  "deleted": [],
+  "deleted": [
+    "2026-12-16-Autonomous-Loops与Agent-Harness工程实践-f995c0d3.md"
+  ],
   "warnings": [
     {
       "file": "2026-02-08-OpenClaw配置文件全解：AGENTS_SOUL_USER_MEMORY怎么配才像外挂大脑_副本3.md",
