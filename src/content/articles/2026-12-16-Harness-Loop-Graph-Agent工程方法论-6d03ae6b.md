@@ -214,4 +214,4 @@ Prompt 定义做什么，Context 定义看到什么，Harness 定义在哪里工
 [原文]https://x.com/0xjmori/status/2131733742292963674?s=46
 
 
-推荐标签：#AI Agent #Harness Engineering #Loop Engineering #Graph Engineering #软件测试 #测试智能化 #Agent架构
+#AI Agent #Harness Engineering #Loop Engineering #Graph Engineering #软件测试 #测试智能化 #Agent架构
