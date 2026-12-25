@@ -844,11 +844,7 @@
     "alan-wechat-article-style/scripts/README.md",
     "公众号-接口测试框架系列-方案.md"
   ],
-  "deleted": [
-    "2026-12-14-北京测试岗位逐条原文与学习清单｜具身智能、智驾和 AI 评测-e455b63a.md",
-    "2026-12-14-北京测试开发转型职位描述库｜智驾、具身智能与 AI 评测-ed3c60c4.md",
-    "2026-12-14-测试开发转型，智驾测试和具身智能测试怎么选？-40836ac7.md"
-  ],
+  "deleted": [],
   "warnings": [
     {
       "file": "2026-02-08-OpenClaw配置文件全解：AGENTS_SOUL_USER_MEMORY怎么配才像外挂大脑_副本3.md",
